@@ -60,9 +60,3 @@ python soft_ai_plotter.py
 # 3. Run Leontief Macroeconomic Stress-Test & Dashboard
 python soft_leontiev_v2.py
 python soft_leontiev_plotter.py
-
-python soft_ai_plotter.py
-
-# 3. Run Leontief Macroeconomic Stress-Test & Dashboard
-python soft_leontiev_v2.py
-python soft_leontiev_plotter.py
